@@ -35,7 +35,7 @@ Permite registrar compras, calcular totales automáticamente y exportar los resu
 
 1. Clona el repositorio:
    ```bash
-   git clone https://github.com/tuusuario/nombre-del-repo.git
+   git clone https://github.com/fercho22savi/ComprasTarjeta_v4.git
 
    📘 Tecnologías utilizadas
 
